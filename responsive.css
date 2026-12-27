@@ -1,0 +1,264 @@
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    align-items: start;
+    padding-top: 4.5rem;
+  }
+
+  .hero-copy,
+  .hero-index,
+  .hero-rule {
+    grid-column: 1;
+  }
+
+  .hero-index {
+    width: min(100%, 38rem);
+  }
+
+  .project-opening,
+  .secondary-project {
+    grid-template-columns: 1fr;
+  }
+
+  .project-title-block {
+    max-width: 44rem;
+  }
+
+  .media-stack {
+    min-height: 42rem;
+  }
+
+  .case-file {
+    grid-template-columns: 1fr;
+  }
+
+  .system-schematic {
+    position: static;
+  }
+
+  body.is-enhanced .system-schematic .segment,
+  body.is-enhanced .system-schematic .node {
+    opacity: 1;
+  }
+
+  body.is-enhanced .system-schematic .node rect {
+    fill: var(--paper);
+    stroke: var(--ink);
+  }
+
+  .case-step {
+    min-height: auto;
+    padding-block: 3.2rem;
+  }
+}
+
+@media (max-width: 680px) {
+  html {
+    scroll-padding-top: 5.2rem;
+  }
+
+  .site-header {
+    min-height: 4.25rem;
+  }
+
+  .site-header nav {
+    gap: 0.9rem;
+  }
+
+  .site-header nav a {
+    font-size: 0.65rem;
+  }
+
+  .wordmark {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: 3.5rem;
+    padding-bottom: 2rem;
+  }
+
+  .hero h1 {
+    max-width: 12ch;
+    font-size: clamp(3rem, 14vw, 4.35rem);
+  }
+
+  .hero-summary {
+    margin-top: 1.5rem;
+  }
+
+  .hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .hero-rule {
+    margin-top: 2.5rem;
+  }
+
+  .section-heading,
+  .experience-row,
+  .education-section {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading {
+    gap: 1.1rem;
+    margin-bottom: 3.6rem;
+  }
+
+  .section-heading h2 {
+    font-size: clamp(2.5rem, 12vw, 3.7rem);
+  }
+
+  .project-title-block h3 {
+    font-size: clamp(3.6rem, 17vw, 5rem);
+  }
+
+  .media-stack {
+    display: grid;
+    gap: 1.1rem;
+    min-height: 0;
+  }
+
+  .media-primary,
+  .media-secondary {
+    position: relative;
+    inset: auto;
+    width: 100%;
+  }
+
+  .media-primary img {
+    aspect-ratio: 4 / 5;
+    height: auto;
+    object-fit: cover;
+    object-position: 50% 47%;
+  }
+
+  .media-secondary {
+    width: 72%;
+    margin-top: -4.6rem;
+    margin-left: auto;
+  }
+
+  .case-file {
+    margin-top: 5rem;
+  }
+
+  .system-schematic {
+    padding: 1rem;
+    box-shadow: 7px 7px 0 var(--navy-deep);
+  }
+
+  .system-schematic svg {
+    margin-block: 0.9rem 0.4rem;
+  }
+
+  .schematic-note {
+    font-size: 0.67rem;
+  }
+
+  .case-step h4 {
+    max-width: 16ch;
+    font-size: clamp(2rem, 9vw, 2.8rem);
+  }
+
+  .secondary-project {
+    margin-top: 6rem;
+  }
+
+  .experience-row {
+    gap: 0.85rem;
+  }
+
+  .experience-row h3 {
+    font-size: 1.8rem;
+  }
+
+  .education-section {
+    padding-top: 5rem;
+  }
+
+  .education-photo {
+    max-width: 28rem;
+  }
+
+  .education-links {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .education-links .button {
+    width: 100%;
+  }
+
+  .site-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 390px) {
+  .site-header nav a {
+    font-size: 0.61rem;
+  }
+
+  .hero-index dl > div {
+    grid-template-columns: 4.9rem 1fr;
+  }
+
+  .hero-rule span:nth-child(2) {
+    display: none;
+  }
+
+  .media-secondary {
+    width: 78%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .system-schematic {
+    position: static;
+  }
+
+  body.is-enhanced .system-schematic .segment,
+  body.is-enhanced .system-schematic .node {
+    opacity: 1;
+  }
+
+  body.is-enhanced .system-schematic .node rect {
+    fill: var(--paper);
+    stroke: var(--ink);
+  }
+
+  .case-step {
+    min-height: auto;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .text-link:hover {
+    color: var(--maize);
+  }
+
+  .hero .text-link:hover,
+  .experience-section a:hover,
+  .education-section a:hover {
+    color: var(--navy);
+  }
+}
