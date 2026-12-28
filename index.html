@@ -40,20 +40,29 @@
             <h3 id="hydroponic-title">Hydroponic dining table</h3>
           </header>
           <p>Our table automates nutrient dosing, water circulation, and grow lights. I wrote the C++ firmware for the table’s ESP32-S3.</p>
-          <dl class="firmware-map" aria-label="Hydroponic table firmware">
-            <div>
-              <dt>Sensors</dt>
-              <dd>Calibrate sensors and compensate for temperature</dd>
+          <div class="project-media">
+            <figure>
+              <img src="assets/hydroponic-table.jpg" width="2048" height="1453" alt="Hydroponic dining table with its circuit board on the tabletop and plants growing in pipes above the reservoir underneath">
+            </figure>
+            <div class="link-row">
+              <a href="assets/hydroponics-final-report.pdf">Read the final report</a>
+              <a href="assets/hydroponics-poster.pdf">Hydroponics poster</a>
             </div>
-            <div>
-              <dt>Motors</dt>
-              <dd>Schedule motor control tasks with FreeRTOS</dd>
-            </div>
-            <div>
-              <dt>Wi-Fi</dt>
-              <dd>Send readings to the HydroMonitor app</dd>
-            </div>
-          </dl>
+            <dl class="firmware-map" aria-label="Hydroponic table firmware">
+              <div>
+                <dt>Sensors</dt>
+                <dd>Calibrate sensors and compensate for temperature</dd>
+              </div>
+              <div>
+                <dt>Motors</dt>
+                <dd>Schedule motor control tasks with FreeRTOS</dd>
+              </div>
+              <div>
+                <dt>Wi-Fi</dt>
+                <dd>Send readings to the HydroMonitor app</dd>
+              </div>
+            </dl>
+          </div>
         </article>
 
         <article class="project" id="tom-and-jerry" aria-labelledby="robot-title">
@@ -62,13 +71,15 @@
             <h3 id="robot-title">Tom &amp; Jerry multi-robot game</h3>
           </header>
           <p>A player drives Tom while Jerry moves on its own. An overhead camera tracks both robots, and a DE2 FPGA displays the arena on a VGA monitor. I assembled Jerry and wrote its STM32 firmware for motor control, obstacle avoidance, and the game’s freeze state.</p>
-          <figure>
-            <img class="arena" src="assets/t_j.jpg" width="1179" height="1787" alt="Two robots in the arena with the FPGA game display in the foreground">
-            <figcaption>The arena and VGA display during the demo.</figcaption>
-          </figure>
-          <div class="link-row">
-            <a href="https://github.com/danielpark643/Tom-and-Jerry-Embedded-Project">Source code</a>
-            <a href="assets/t_j-poster.png">Project poster</a>
+          <div class="project-media arena-media">
+            <figure>
+              <img src="assets/t_j.jpg" width="1179" height="1787" alt="Two robots in the arena with the FPGA game display in the foreground">
+              <figcaption>The arena and VGA display during the demo.</figcaption>
+            </figure>
+            <div class="link-row">
+              <a href="https://github.com/danielpark643/Tom-and-Jerry-Embedded-Project">Source code</a>
+              <a href="assets/t_j-poster.png">Project poster</a>
+            </div>
           </div>
         </article>
       </div>
@@ -107,7 +118,10 @@
           <p>I used CT scans to build statistical models of upper-arm and collarbone shape in MATLAB.</p>
         </div>
       </article>
-      <a class="button" href="resume.html">Read my résumé</a>
+      <div class="link-row resume-actions">
+        <a class="button" href="assets/daniel-park-resume.pdf" download>Download résumé</a>
+        <a href="resume.html">Read my résumé</a>
+      </div>
     </section>
   </main>
 
@@ -115,7 +129,7 @@
     <div class="wrap footer-grid">
       <div>
         <h2 id="contact-title">Contact</h2>
-        <p>Send me a message on LinkedIn.</p>
+        <p><a href="mailto:danielpk643@gmail.com">danielpk643@gmail.com</a></p>
       </div>
       <div class="link-row">
         <a href="https://www.linkedin.com/in/daniel-park-502128293/">LinkedIn</a>

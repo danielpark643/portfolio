@@ -155,7 +155,7 @@ a:focus-visible {
 .project {
   display: grid;
   grid-template-rows: subgrid;
-  grid-row: span 4;
+  grid-row: span 3;
   align-items: start;
   padding-top: 1.05rem;
   border-top: 2px solid var(--plum);
@@ -176,13 +176,18 @@ a:focus-visible {
 
 .project figure, .firmware-map { margin-top: .35rem; }
 
-.arena {
+.project-media {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.project figure img {
   width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  object-position: 50% 45%;
   border-radius: .4rem;
 }
+
+.arena-media { width: min(100%, 21rem); }
 
 figcaption {
   margin-top: .55rem;
@@ -225,11 +230,12 @@ figcaption {
 .role-title { color: var(--quiet); }
 .role-title + p { margin-top: .55rem; max-width: 64ch; }
 
+.resume-actions { margin-top: 1.25rem; }
+
 .button {
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
-  margin-top: 1.25rem;
   padding: .5rem .95rem;
   border: 1px solid currentColor;
   border-radius: .35rem;
