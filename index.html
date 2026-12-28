@@ -15,7 +15,7 @@
     <nav class="wrap site-nav" aria-label="Main navigation">
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
-      <a href="resume.html">Résumé</a>
+      <a href="assets/daniel-park-resume.pdf">Résumé</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -25,7 +25,7 @@
       <div class="wrap intro-grid">
         <h1 id="name">Daniel Park</h1>
         <div class="intro-copy">
-          <p>I study computer engineering at the University of Michigan. I write firmware for microcontrollers and have worked on web applications and automated testing.</p>
+          <p>Student at the University of Michigan studying Computer Engineering, specializing in Embedded Systems.</p>
         </div>
         <img class="portrait" src="assets/me.jpg" width="636" height="692" alt="Daniel Park">
       </div>
@@ -76,6 +76,20 @@
               <img src="assets/t_j.jpg" width="1179" height="1787" alt="Two robots in the arena with the FPGA game display in the foreground">
               <figcaption>The arena and VGA display during the demo.</figcaption>
             </figure>
+            <dl class="firmware-map" aria-label="Tom and Jerry system components">
+              <div>
+                <dt>Vision</dt>
+                <dd>An overhead camera and Raspberry Pi track both robots.</dd>
+              </div>
+              <div>
+                <dt>Motion</dt>
+                <dd>Jerry’s STM32 uses time-of-flight sensors to avoid obstacles.</dd>
+              </div>
+              <div>
+                <dt>Display</dt>
+                <dd>A DE2 FPGA draws the live arena map over VGA.</dd>
+              </div>
+            </dl>
             <div class="link-row">
               <a href="https://github.com/danielpark643/Tom-and-Jerry-Embedded-Project">Source code</a>
               <a href="assets/t_j-poster.png">Project poster</a>
@@ -118,10 +132,7 @@
           <p>I used CT scans to build statistical models of upper-arm and collarbone shape in MATLAB.</p>
         </div>
       </article>
-      <div class="link-row resume-actions">
-        <a class="button" href="assets/daniel-park-resume.pdf" download>Download résumé</a>
-        <a href="resume.html">Read my résumé</a>
-      </div>
+      <a class="button" href="assets/daniel-park-resume.pdf">Read my résumé</a>
     </section>
   </main>
 
