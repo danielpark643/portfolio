@@ -1,240 +1,142 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daniel Park | Portfolio</title>
-    
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Press+Start+2P&display=swap" rel="stylesheet">
-    
-    <!-- External Stylesheet Linked Here -->
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Daniel Park studies computer engineering at the University of Michigan and builds embedded and full-stack software.">
+  <meta name="theme-color" content="#eae5f0">
+  <title>Daniel Park</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap site-nav" aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="resume.html">Résumé</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-    <!-- Top Anchor for Logo Scroll -->
-    <div id="top"></div>
-
-    <!-- Background Wave Layers -->
-    <div class="wave-pattern dim"></div>
-    <div class="wave-pattern bright"></div>
-
-    <!-- Top Header Navigation Bar -->
-    <header class="navbar">
-        <a href="#top" class="brand-logo-link" title="Back to Top">
-            <!-- UPDATED PATH -->
-            <img src="assets/logo.png" alt="Daniel Park Logo" class="brand-logo">
-        </a>
-        
-        <ul class="nav-links">
-            <li><a href="#about" class="nav-item">About</a></li>
-            <li><a href="#projects" class="nav-item">Projects</a></li>
-            <li><a href="#experience" class="nav-item">Experience</a></li>
-            <li><a href="#skills" class="nav-item">Skills</a></li>
-            <li><a href="#resume" class="nav-item">Resume</a></li>
-            <li><a href="#contact" class="nav-item">Contact</a></li>
-        </ul>
-    </header>
-
-    <!-- Continuous Scrolling Content Below Navbar -->
-    <main class="content">
-        
-        <div class="hero-container">
-            <div class="hero-text">
-                <p class="greeting">Hello, I'm</p>
-                <h1 class="name-title">DANIEL<br>PARK</h1>
-                <p class="tagline">Engineer, Developer, Designer</p>
-                
-                <div class="social-links">
-                    <a href="https://github.com/danielpark643" target="_blank" rel="noopener noreferrer" title="GitHub">
-                        <svg viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
-                    </a>
-                    <a href="https://LinkedIn.com/in/danielparkNJ" target="_blank" rel="noopener noreferrer" title="LinkedIn">
-                        <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
-                    </a>
-                </div>
-            </div>
-
-            <div class="hero-code">
-                <div class="code-window-wrapper">
-                    <div class="code-window">
-<pre><code><span class="keyword">const</span> developer = {
-  <span class="prop">name:</span> <span class="string">'Daniel Park'</span>,
-  <span class="prop">skills:</span> [<span class="string">'C'</span>, <span class="string">'C++'</span>, <span class="string">'Python'</span>, 
-           <span class="string">'TypeScript'</span>, <span class="string">'STM32'</span>],
-  <span class="prop">hardWorker:</span> <span class="keyword">true</span>,
-  <span class="prop">quickLearner:</span> <span class="keyword">true</span>
-  <span class="prop">openToWork:</span> <span class="keyword">true</span>
-};</code></pre>
-                    </div>
-                </div>
-            </div>
+  <main id="main" tabindex="-1">
+    <section class="intro" id="about" aria-labelledby="name">
+      <div class="wrap intro-grid">
+        <h1 id="name">Daniel Park</h1>
+        <div class="intro-copy">
+          <p>I study computer engineering at the University of Michigan. I write firmware for microcontrollers and have worked on web applications and automated testing.</p>
         </div>
+        <img class="portrait" src="assets/me.jpg" width="636" height="692" alt="Daniel Park">
+      </div>
+    </section>
 
-        <section id="about">
-            <div class="about-header-line">
-                <span class="line"></span> About Me
+    <section class="wrap section" id="work" aria-labelledby="projects">
+      <h2 id="projects">Projects</h2>
+      <div class="projects-grid">
+        <article class="project" id="hydroponic-table" aria-labelledby="hydroponic-title">
+          <header>
+            <time datetime="2026-12">December 2026</time>
+            <h3 id="hydroponic-title">Hydroponic dining table</h3>
+          </header>
+          <p>Our table automates nutrient dosing, water circulation, and grow lights. I wrote the C++ firmware for the table’s ESP32-S3.</p>
+          <div class="project-media">
+            <figure>
+              <img src="assets/hydroponic-table.jpg" width="2048" height="1453" alt="Hydroponic dining table with its circuit board on the tabletop and plants growing in pipes above the reservoir underneath">
+            </figure>
+            <div class="link-row">
+              <a href="assets/hydroponics-final-report.pdf">Read the final report</a>
+              <a href="assets/hydroponics-poster.pdf">Hydroponics poster</a>
             </div>
-            
-            <div class="about-layout">
-                <div class="about-left">
-                    <h2>Architect through Hardware,<br>Implement through Software.</h2>
-                    <p class="about-intro">
-                        Hi, I'm <span class="highlight-cyan">Daniel Park</span>. I am a <span class="highlight-cyan">Computer Engineering Student</span> who blends low-level system logic, real-time microcontrollers, and hardware-software workflows.
-                    </p>
+            <dl class="firmware-map" aria-label="Hydroponic table firmware">
+              <div>
+                <dt>Sensors</dt>
+                <dd>Calibrate sensors and compensate for temperature</dd>
+              </div>
+              <div>
+                <dt>Motors</dt>
+                <dd>Schedule motor control tasks with FreeRTOS</dd>
+              </div>
+              <div>
+                <dt>Wi-Fi</dt>
+                <dd>Send readings to the HydroMonitor app</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
 
-                    <div class="about-list">
-                        <div class="about-item">
-                            <span class="item-tag">Hardware_Root</span>
-                            <p><strong>University of Michigan</strong> / Computer Engineering. Built a strong foundation in digital logic, circuit design, and low-level system architecture.</p>
-                        </div>
-                        <div class="about-item">
-                            <span class="item-tag">Firmware_Logic</span>
-                            <p><strong>Embedded Systems</strong>. Building real-time applications and multi-node hardware setups through clean, efficient C/C++ code.</p>
-                        </div>
-                        <div class="about-item">
-                            <span class="item-tag">My_Vibe</span>
-                            <p>High-performance, bare-metal systems infused with precise, deterministic details.</p>
-                        </div>
-                    </div>
-
-                    <p class="about-footer">
-                        Equipped with an <span class="highlight-cyan">engineer's eye</span> and a <span class="highlight-cyan">developer's toolkit</span>, I'm ready to build projects that perform at the highest level.
-                    </p>
-                </div>
-
-                <div class="about-right">
-                    <img src="assets/me.jpg" alt="Daniel Park" class="glowing-portrait">
-                    <p class="portrait-caption">/* Daniel Park, 2026 */</p>
-                </div>
+        <article class="project" id="tom-and-jerry" aria-labelledby="robot-title">
+          <header>
+            <time datetime="2026-04">April 2026</time>
+            <h3 id="robot-title">Tom &amp; Jerry multi-robot game</h3>
+          </header>
+          <p>A player drives Tom while Jerry moves on its own. An overhead camera tracks both robots, and a DE2 FPGA displays the arena on a VGA monitor. I assembled Jerry and wrote its STM32 firmware for motor control, obstacle avoidance, and the game’s freeze state.</p>
+          <div class="project-media arena-media">
+            <figure>
+              <img src="assets/t_j.jpg" width="1179" height="1787" alt="Two robots in the arena with the FPGA game display in the foreground">
+              <figcaption>The arena and VGA display during the demo.</figcaption>
+            </figure>
+            <div class="link-row">
+              <a href="https://github.com/danielpark643/Tom-and-Jerry-Embedded-Project">Source code</a>
+              <a href="assets/t_j-poster.png">Project poster</a>
             </div>
-        </section>
+          </div>
+        </article>
+      </div>
+    </section>
 
-        <section id="projects">
-            <h2>Projects</h2>
-            
-            <div class="projects-grid">
-                
-                <a href="#modal-tomjerry" class="project-card-link">
-                    <div class="project-card">
-                        <div class="project-card-header">
-                            <h3>Tom & Jerry Multi-Robot</h3>
-                            <span class="badge badge-purple">ACADEMIC</span>
-                        </div>
-                        <p>Architected a multi-node system using STM32 microcontrollers and a DE2 FPGA with real-time wireless UART tracking and PWM motor control.</p>
-                        <div class="project-tags">
-                            <span class="tag">C/C++</span>
-                            <span class="tag">STM32</span>
-                            <span class="tag">FPGA/Verilog</span>
-                        </div>
-                    </div>
-                </a>
-
-            </div>
-        </section>
-
-        <section id="experience">
-            <h2>Experience</h2>
-            <div class="card">
-                <h3>Full-Stack Engineer — Crateble</h3>
-                <p>Developed automated regression testing suites and built full-stack software features across frontend and backend systems.</p>
-            </div>
-        </section>
-
-        <section id="skills">
-            <h2>Skills</h2>
-            <div class="card">
-                <p><strong>Languages:</strong> C, C++, Python, Verilog, ARM Assembly, JavaScript</p>
-                <p style="margin-top: 0.5rem;"><strong>Hardware:</strong> STM32, I2C, UART, PWM, Logic Analyzers, Oscilloscopes</p>
-            </div>
-        </section>
-
-        <section id="resume">
-            <h2>Resume</h2>
-            <div class="card">
-                <p>Download my full resume or view technical details on GitHub.</p>
-            </div>
-        </section>
-
-        <section id="contact">
-            <h2>Contact</h2>
-            <div class="card">
-                <p>Email: danielpk@umich.edu</p>
-                <p style="margin-top: 0.5rem;">GitHub: github.com/danielpark643</p>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- PURE CSS MODAL FOR TOM & JERRY PROJECT -->
-    <div id="modal-tomjerry" class="modal-overlay">
-        <div class="modal-container">
-            <a href="#projects" class="btn-esc"><span class="times">&times;</span> ESC</a>
-            
-            <div class="modal-header">
-                <span class="badge badge-purple" id="modal-badge">ACADEMIC</span>
-                <h1>Tom & Jerry Embedded System</h1>
-                <p class="modal-tech">C, C++, STM32, DE2 FPGA, Verilog, UART</p>
-            </div>
-
-            <!-- DUAL SMALL IMAGE CONTAINER -->
-            <div class="modal-image-container">
-                <img src="assets/t_j.jpg" alt="Tom & Jerry Project Preview" class="modal-image">
-                <img src="assets/t_j-poster.png" alt="Tom & Jerry Project Detail" class="modal-image">
-            </div>
-
-            <div class="modal-body">
-                <h3 class="modal-heading">// Overview</h3>
-                <p>Architected a gamified embedded system utilizing STM32 microcontrollers and a DE2 FPGA, enabling real-time coordination between an autonomous robot (Jerry) and a PS2 controller-driven robot (Tom). The system integrates a dedicated computer vision pipeline via a Raspberry Pi 3B and PiCam to process visual data, driving custom wireless game logic and rendering a live arena visualization over VGA.</p>
-                
-                <h3 class="modal-heading">// Key Features</h3>
-                <ul>
-                    <li><strong>Autonomous Navigation & Firmware:</strong> Developed motor control and state-machine firmware for the autonomous robot using PWM-driven outputs and I2C time-of-flight sensors for real-time wall avoidance, establishing a framework that also powered the controller-driven robot.</li>
-                    <li><strong>Computer Vision Pipeline:</strong> Configured a Raspberry Pi 3B and Pi See3Cam utilizing OpenCV to process real-time AprilTag detection, calculating precise spatial XY coordinates across the physical arena.</li>
-                    <li><strong>Custom Wireless Communication:</strong> Engineered a robust UART wireless protocol utilizing ESP32 modules to transmit coordinate data and state commands between the vision pipeline, the robots, and the central hub.</li>
-                    <li><strong>Hardware-Accelerated Gamification:</strong> Interfaced an STM32 central hub with a DE2 FPGA to process game states, orchestrate the multi-node network, and render real-time graphics over a VGA display.</li>
-                </ul>
-            </div>
-
-            <div class="modal-actions">
-                <a href="https://github.com/danielpark643" target="_blank" rel="noopener noreferrer" class="btn-action">
-                    GitHub Repo
-                </a>
-                <a href="YOUR_GOOGLE_DRIVE_LINK_HERE" target="_blank" rel="noopener noreferrer" class="btn-action">
-                    Live Demo
-                </a>
-            </div>
+    <section class="wrap section experience" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <article class="role">
+        <p class="date"><time datetime="2027-06">June 2027</time></p>
+        <div>
+          <h3>Lockheed Martin</h3>
+          <p class="role-title">Incoming Embedded Software Engineer</p>
         </div>
+      </article>
+      <article class="role">
+        <p class="date"><time datetime="2027-01">Jan</time> to <time datetime="2027-05">May 2027</time></p>
+        <div>
+          <h3>Aptiv</h3>
+          <p class="role-title">Incoming Embedded Software Engineer</p>
+          <p>I’ll work on a prototype that lets engineers tune an embedded camera’s image processing from a desktop app over UDP. The project is part of Michigan’s Multidisciplinary Design Program.</p>
+        </div>
+      </article>
+      <article class="role">
+        <p class="date"><time datetime="2025-07">Jul 2025</time> to <time datetime="2026-11">Nov 2026</time></p>
+        <div>
+          <h3>Crateble</h3>
+          <p class="role-title">Full-Stack Engineer</p>
+          <p>I built a JavaScript and Selenium test framework for 15+ user flows and shipped features and fixes using NestJS, Next.js, and Prisma.</p>
+        </div>
+      </article>
+      <article class="role">
+        <p class="date"><time datetime="2023-01">Jan 2023</time> to <time datetime="2024-12">Dec 2024</time></p>
+        <div>
+          <h3>University of Michigan Transportation Research Institute</h3>
+          <p class="role-title">Researcher</p>
+          <p>I used CT scans to build statistical models of upper-arm and collarbone shape in MATLAB.</p>
+        </div>
+      </article>
+      <div class="link-row resume-actions">
+        <a class="button" href="assets/daniel-park-resume.pdf" download>Download résumé</a>
+        <a href="resume.html">Read my résumé</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" aria-labelledby="contact-title">
+    <div class="wrap footer-grid">
+      <div>
+        <h2 id="contact-title">Contact</h2>
+        <p><a href="mailto:danielpk643@gmail.com">danielpk643@gmail.com</a></p>
+      </div>
+      <div class="link-row">
+        <a href="https://www.linkedin.com/in/daniel-park-502128293/">LinkedIn</a>
+        <a href="https://github.com/danielpark643">GitHub</a>
+        <a href="#top">Back to top</a>
+      </div>
     </div>
-
-    <!-- JavaScript for Mouse Lighting & Active Nav Highlighting -->
-    <script>
-        // 1. Mouse Cursor Lighting Effect
-        document.addEventListener('mousemove', (e) => {
-            document.documentElement.style.setProperty('--mouse-x', `${e.clientX}px`);
-            document.documentElement.style.setProperty('--mouse-y', `${e.clientY}px`);
-        });
-
-        // 2. Active Tab Highlighting on Scroll
-        const sections = document.querySelectorAll('section');
-        const navItems = document.querySelectorAll('.nav-item');
-
-        window.addEventListener('scroll', () => {
-            let current = '';
-            sections.forEach(section => {
-                const sectionTop = section.offsetTop;
-                if (pageYOffset >= sectionTop - 150) {
-                    current = section.getAttribute('id');
-                }
-            });
-
-            navItems.forEach(item => {
-                item.classList.remove('active');
-                if (item.getAttribute('href') === `#${current}`) {
-                    item.classList.add('active');
-                }
-            });
-        });
-    </script>
+  </footer>
 </body>
 </html>
